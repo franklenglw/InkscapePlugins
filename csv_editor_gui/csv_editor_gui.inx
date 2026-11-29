@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+    <name>CSV表格编辑器</name>
+    <id>com.moyu.csv_gui_editor</id>
+    <effect needs-live-preview="false" implements-custom-gui="true">
+        <object-type>all</object-type>
+        <effects-menu>
+            <submenu name="Text" _translate="yes"/>
+        </effects-menu>
+    </effect>
+    <script>
+        <command location="inx" interpreter="python">csv_editor_gui.py</command>
+    </script>
+</inkscape-extension>
